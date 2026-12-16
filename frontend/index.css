@@ -51,24 +51,35 @@
 
 }
 body {
-    background-color:whitesmoke;
+    margin: 0;
+    background-color: #f0fdf4;
     font-family: Arial, sans-serif;
+    color: #1f2937;
 }
 
 .navbar {
-    border: 2px solid black;
-    padding: 15px;
+    background-color: #065f46;
+    padding: 20px;
     text-align: center;
-    background-color: burlywood;
 }
+
 .navbar a {
-    color: black;
+    color: #ffffff;
     text-decoration: none;
     padding: 15px;
 }
+
 .navbar a:hover {
-    background-color:rgb(177,132,72);
+    background-color: #047857;
+    color: white;
+    border-radius: 5px;
 }
-body {
-    margin: 0px;
+
+button {
+    background-color: #047857;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
 }
